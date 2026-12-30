@@ -40,5 +40,5 @@
 | **Package** | `com.amnix.allopay` |
 | **Version** | `4.3` |
 | **Minimum SDK** | API 24 (Android 7.0+) |
-| **APK SHA-256** | `f40895bbd46364198b3b294faa9686bdfb785055e067c825c40b45e7bac84ca7` |
+| **APK SHA-256** | `c6599f0df9a9f3b6c3bb91f92ad841361f1b7c37b50df6be578ad909ae4ca2a6` |
 | **Signing Cert SHA-256** | `387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3` |
