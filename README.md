@@ -4,7 +4,7 @@
 
 # AlloPay
 
-### Android payment & tracking utility
+### Bill-splitting & payment utility for Android
 
 ![Version](https://img.shields.io/badge/VERSION-v4.3-7b2ff7?style=for-the-badge&labelColor=141233)
 ![Android](https://img.shields.io/badge/ANDROID-7.0%2B%20(API%2024)-d6246e?style=for-the-badge&labelColor=141233)
